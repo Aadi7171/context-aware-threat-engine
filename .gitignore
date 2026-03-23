@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# YOLO weights (auto-downloaded, large files)
+*.pt
+*.onnx
+
+# OpenCV / video artifacts
+*.mp4
+*.avi
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ultralytics telemetry
+runs/
